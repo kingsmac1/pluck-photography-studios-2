@@ -2,7 +2,7 @@
   "tiers": [
     {
       "name": "Silver",
-      "price": "$260",
+      "price": "$300",
       "features": [
         "Up to 2 outfits",
         "8 edited high resolution images",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Gold",
-      "price": "$340",
+      "price": "$400",
       "features": [
         "Up to 3 outfits",
         "12 edited high resolution images",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Platinum",
-      "price": "$420",
+      "price": "$500",
       "features": [
         "Up to 4 outfits",
         "16 edited high resolution images",
